@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
     <PropertyGroup>
-        <TargetFramework>netcoreapp2.2</TargetFramework>
+        <TargetFramework>netstandard2.0</TargetFramework>
 
         <IsPackable>true</IsPackable>
 
@@ -9,7 +9,7 @@
 
         <Authors>Chris Hodges</Authors>
 
-        <Description>ToDataTable is a pair of .Net Core extension methods that allow you to create a .Net DataTable (or a SQL Server Table-Valued Parameter) from a collection of objects.</Description>
+        <Description>ToDataTable is a pair of .NET extension methods that allow you to create a .NET DataTable (or a SQL Server Table-Valued Parameter) from a collection of objects.</Description>
 
         <PackageLicenseUrl></PackageLicenseUrl>
 
@@ -23,15 +23,15 @@
 
         <StartupObject />
 
-        <AssemblyVersion>0.1.2.0</AssemblyVersion>
+        <AssemblyVersion>0.2.0.0</AssemblyVersion>
 
-        <FileVersion>0.1.2.0</FileVersion>
+        <FileVersion>0.2.0.0</FileVersion>
 
         <PackageLicenseExpression>MIT</PackageLicenseExpression>
 
-        <Version>0.1.0</Version>
+        <Version>0.2.0</Version>
 
-        <PackageVersion>0.1.2</PackageVersion>
+        <PackageVersion>0.2.0</PackageVersion>
     </PropertyGroup>
 
     <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
